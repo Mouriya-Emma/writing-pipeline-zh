@@ -9,7 +9,7 @@
 ## 安装
 
 ```bash
-npx @anthropic-ai/skills install anc/writing-pipeline-zh
+npx skills add Mouriya-Emma/writing-pipeline-zh
 ```
 
 ## 包含的 Skills
