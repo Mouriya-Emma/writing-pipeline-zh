@@ -1,6 +1,7 @@
 ---
 name: wp-outline-build
 description: 写作流水线阶段二：大纲。基于选题结果构建逻辑骨架，定义读者画像、论证路径、文章结构、节奏分配。通过对抗检验后才允许进入写作阶段。当 writing-pipeline 编排器进入大纲阶段时调用。
+hide: true
 ---
 
 # 大纲
