@@ -1,6 +1,7 @@
 ---
 name: wp-topic-select
 description: 写作流水线阶段一：选题。识别素材结构，沿预设方向发散候选角度，通过对抗分析筛选，确定选题形态和写作方案。当 writing-pipeline 编排器进入选题阶段时调用。
+hide: true
 ---
 
 # 选题
